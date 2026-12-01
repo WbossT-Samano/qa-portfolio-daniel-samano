@@ -1,7 +1,7 @@
 # Portafolio de QA Engineering — Daniel Sámano
 
 **QA Engineer | Pruebas Manuales (Web, Mobile & API REST) | Enfoque UI/UX**  
-Querétaro, México (Disponible Remoto) · [LinkedIn](TU-ENLACE-DE-LINKEDIN) · dansamram@gmail.com
+Querétaro, México (Disponible Remoto) · [LinkedIn](https://www.linkedin.com/in/daniel-samano-qa/) · dansamram@gmail.com
 
 ---
 
@@ -28,4 +28,4 @@ QA Engineer con formación en Ingeniería en Animación y Efectos Visuales, y ex
 
 ## Contacto
 * **Correo:** dansamram@gmail.com
-* **LinkedIn:** [Agrega aquí tu URL de LinkedIn]
+* **LinkedIn:** https://www.linkedin.com/in/daniel-samano-qa/
