@@ -22,5 +22,5 @@ Evaluación de calidad de la aplicación web **Urban Routes** enfocada en el flu
 | **Total** | **52** | **32** | **18** | **2** | **18 defectos en Jira** |
 
 ## Artefactos Incluidos
-* [Checklists y casos de prueba cross-browser (Excel)](./docs/urban-routes-web-tests.xlsx)
-* [Resumen de reportes de bugs destacados](./docs/bug-reports-destacados.md)
+- [Checklists y casos de prueba cross-browser (Excel)](https://github.com/WbossT-Samano/qa-portfolio-daniel-samano/blob/main/03-urban-routes-web-ui/docs/03-urban-routes-web-uidocsurban-routes-web-tests.xlsx.xlsx)
+- [Resumen de reportes de bugs destacados](./docs/bug-reports-destacados.md)
