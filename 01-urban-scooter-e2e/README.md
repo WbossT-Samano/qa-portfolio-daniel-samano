@@ -26,6 +26,6 @@ Validación integral de la plataforma **Urban Scooter** (servicio de alquiler de
 *\*Algunos defectos web se reflejan simultáneamente en la checklist funcional y en la matriz de validación de datos.*
 
 ## Artefactos Incluidos
-* [Suite completa de pruebas (Excel)]([01-urban-scooter-e2e/docs/urban-scooter-e2edocsurban-scooter-test-suite.xlsx](https://github.com/WbossT-Samano/qa-portfolio-daniel-samano/blob/main/01-urban-scooter-e2e/docs/urban-scooter-e2edocsurban-scooter-test-suite.xlsx))
-* [Mapa mental de descomposición funcional (Miro)](https://miro.com/app/board/uXjVEWm9TJY=/?share_link_id=60391112737)
-* [Resumen de reportes de bugs destacados](./docs/bug-reports-destacados.md)
+- [Suite completa de pruebas (Excel)](https://github.com/WbossT-Samano/qa-portfolio-daniel-samano/blob/main/01-urban-scooter-e2e/docs/urban-scooter-e2edocsurban-scooter-test-suite.xlsx)
+- [Mapa mental de descomposición funcional (Miro)](https://miro.com/app/board/uXjVEWm9TJY=/?share_link_id=60391112737)
+- [Resumen de reportes de bugs destacados](./docs/bug-reports-destacados.md)
