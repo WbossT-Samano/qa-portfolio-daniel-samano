@@ -21,5 +21,5 @@ Validación a nivel de backend de la API REST de **Urban Grocers** utilizando **
 | **Total** | **24** | **9** | **15** | **15 defectos de backend detectados** |
 
 ## Artefactos Incluidos
-* [Matriz de casos de prueba y respuestas JSON (Excel)](./docs/urban-grocers-api-tests.xlsx)
-* [Resumen de defectos críticos de API](./docs/bug-reports-destacados.md)
+- [Matriz de casos de prueba y respuestas JSON (Excel)](https://github.com/WbossT-Samano/qa-portfolio-daniel-samano/blob/main/02-urban-grocers-api/docs/02-urban-grocers-apidocsurban-grocers-api-tests.xlsx.xlsx)
+- [Resumen de defectos críticos de API](./docs/bug-reports-destacados.md)
